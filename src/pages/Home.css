@@ -1,0 +1,36 @@
+.slider-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.slider {
+  position: relative;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.slides img.active {
+  display: block;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
